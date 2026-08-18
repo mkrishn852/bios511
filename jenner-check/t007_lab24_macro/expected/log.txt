@@ -1,0 +1,80 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA sashelp_pricedata_mock
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote sashelp_pricedata_mock (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sashelp_snacks_mock
+
+NOTE: Processing inline DATALINES (4 lines)
+NOTE: Invalid data for price in line 1 9-14.
+RULE:     ----+----1----+----2
+1         Pretzel twists 2.50
+NOTE: Invalid data for price in line 2 8-12.
+RULE:     ----+----1----+----2
+2         Potato chips 3.00
+NOTE: Invalid data for price in line 4 10-14.
+RULE:     ----+----1----+----2
+4         Tortilla chips 3.25
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote sashelp_snacks_mock (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MLOGIC(PROGRAM2):  Beginning execution.
+MLOGIC(PROGRAM2):  Parameter LIB has value work
+MLOGIC(PROGRAM2):  Parameter DS has value sashelp_pricedata_mock
+MLOGIC(PROGRAM2):  Parameter CLASS has value region product
+MLOGIC(PROGRAM2):  Parameter VAR has value price discount
+MLOGIC(PROGRAM2):  Parameter STATS has value mean min max
+SYMBOLGEN:  Macro variable DS resolves to sashelp_pricedata_mock
+SYMBOLGEN:  Macro variable LIB resolves to work
+SYMBOLGEN:  Macro variable DS resolves to sashelp_pricedata_mock
+SYMBOLGEN:  Macro variable STATS resolves to mean min max
+SYMBOLGEN:  Macro variable CLASS resolves to region product
+SYMBOLGEN:  Macro variable VAR resolves to price discount
+SYMBOLGEN:  Macro variable DS resolves to sashelp_pricedata_mock
+SYMBOLGEN:  Macro variable DS resolves to sashelp_pricedata_mock
+SYMBOLGEN:  Macro variable DS resolves to sashelp_pricedata_mock
+MPRINT(PROGRAM2):   title1 "Dataset: sashelp_pricedata_mock";
+MPRINT(PROGRAM2):   ods noproctitle;
+MPRINT(PROGRAM2):   proc means data=work.sashelp_pricedata_mock mean min max;
+MPRINT(PROGRAM2):   class region product;
+MPRINT(PROGRAM2):   var price discount;
+MPRINT(PROGRAM2):   output out=sashelp_pricedata_mock_stats;
+MPRINT(PROGRAM2):   run;
+MPRINT(PROGRAM2):   title1 "Dataset: sashelp_pricedata_mock_stats";
+MPRINT(PROGRAM2):   proc print data=sashelp_pricedata_mock_stats;
+MPRINT(PROGRAM2):   where _type_=1 & _stat_="MIN";
+MPRINT(PROGRAM2):   run;
+NOTE: Option TITLE changed to Dataset: sashelp_pricedata_mock.
+NOTE: PROC MEANS
+NOTE: Output dataset sashelp_pricedata_mock_stats has 27 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Dataset: sashelp_pricedata_mock_stats.
+NOTE: PROC PRINT data=sashelp_pricedata_mock_stats
+
+NOTE: PROC PRINT completed: 2 observations printed, 7 variables
+MLOGIC(PROGRAM4):  Beginning execution.
+MLOGIC(PROGRAM4):  Parameter DS has value sashelp.baseball
+SYMBOLGEN:  Macro variable OBS resolves to 0
+SYMBOLGEN:  Macro variable DS resolves to sashelp.baseball
+MPRINT(PROGRAM4):   title1 "Dataset: sashelp.baseball";
+NOTE: Option TITLE changed to Dataset: sashelp.baseball.
+MLOGIC(PROGRAM4):  Beginning execution.
+MLOGIC(PROGRAM4):  Parameter DS has value sashelp_snacks_mock
+SYMBOLGEN:  Macro variable OBS resolves to 1
+SYMBOLGEN:  Macro variable DS resolves to sashelp_snacks_mock
+SYMBOLGEN:  Macro variable DS resolves to sashelp_snacks_mock
+MPRINT(PROGRAM4):   title1 "Dataset: sashelp_snacks_mock";
+MPRINT(PROGRAM4):   proc print data=sashelp_snacks_mock (obs=5);
+MPRINT(PROGRAM4):   run;
+NOTE: Option TITLE changed to Dataset: sashelp_snacks_mock.
+NOTE: PROC PRINT data=sashelp_snacks_mock
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables

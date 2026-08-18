@@ -1,0 +1,16 @@
+                                           Proc Print on NWAY OrSales Dataset
+
+Product_Line  Product_Category  Profit_Sum
+Drivers       Golf                 $340.00
+Putters       Golf                 $215.50
+Shorts        Running-Jogging       $12.10
+Sneakers      Running-Jogging      $106.25
+
+                                            Custom-Named Summary Statistics
+
+Product_Line  Product_Category  Profit_Sum  Retail_Price_Sum  Profit_Mean  Retail_Price_Mean
+Drivers       Golf                     340               700          340                700
+Putters       Golf                   215.5               750       107.75                375
+Shorts        Running-Jogging         12.1             24.99         12.1              24.99
+Sneakers      Running-Jogging       106.25            209.99       53.125            104.995
+

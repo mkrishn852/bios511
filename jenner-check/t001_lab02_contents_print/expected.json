@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T13:16:21.211750+00:00",
+  "_captured_run_id": "r_1e8723dac28745589749e33b2d1a3933",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA sashelp_orsales_mock",
+    "NOTE: Processing inline DATALINES (6 lines)",
+    "NOTE: Read 6 rows from DATALINES.",
+    "NOTE: Wrote sashelp_orsales_mock (6 rows, 8 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
