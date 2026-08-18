@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_lab07_report",
+  "source_file": "lab07_730391571.sas",
+  "source_blob_sha": "2378f0876cce1848103f8f99ad0d18eb973d2d71",
+  "source_commit": "befa04c020bde72e55daf275eb26dd12b8790252",
+  "notes": "Three PROC REPORT variants: a WHERE-filtered detail report on SASHELP.BASEBALL, a grouped summary report with custom column labels, and a crosstab-style report on car counts by origin/type. SASHELP.BASEBALL and SASHELP.CARS are available on Jenner and used directly. SASHELP.SHOES is not shipped by Jenner so a small inline mock with matching columns (Region, Product, Sales, Inventory) stands in for it. The original script's invalid `option missing=0;` line (singular OPTION is not a SAS statement; PROC REPORT has no such statement -- confirmed against the SAS 9.4 Base SAS Procedures Guide) was corrected to the documented `missing` flag on the PROC REPORT statement itself, per sas-expert review."
+}

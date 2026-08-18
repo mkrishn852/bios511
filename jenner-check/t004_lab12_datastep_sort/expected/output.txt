@@ -1,0 +1,12 @@
+              Top 15 Observations Sorted Based on Highest Percent Change in Density between 2000 and 2010
+
+ statename  division  density_2010  density_2000        comb_statediv  percentchange
+Wyoming     Mountain           5.8           5.1  Wyoming: Mountain            13.73
+California  Pacific          239.1           217  California: Pacific          10.18
+Montana     Mountain           6.8           6.2  Montana: Mountain             9.68
+Texas       West                 .             .  Texas: West                      .
+New         York                 .             .  New: York                        .
+Florida     South                .         350.6  Florida: South                   .
+Ohio        East                 .             .  Ohio: East                       .
+Vermont     New                  .          67.9  Vermont: New                     .
+

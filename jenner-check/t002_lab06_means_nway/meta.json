@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_lab06_means_nway",
+  "source_file": "lab06_730391571.sas",
+  "source_blob_sha": "ab27b9bd6a3d98a14c878564a6e42151c1bd100f",
+  "source_commit": "befa04c020bde72e55daf275eb26dd12b8790252",
+  "notes": "PROC MEANS NWAY with autoname and custom-named output statistics on SASHELP.ORSALES, grouped by Product_Line/Product_Category. Jenner does not ship SASHELP.ORSALES so a small inline mock with matching columns stands in for it."
+}

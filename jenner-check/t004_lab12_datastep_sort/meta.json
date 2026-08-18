@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_lab12_datastep_sort",
+  "source_file": "lab12_730391571.sas",
+  "source_blob_sha": "238f5c15428aaa06aab48e724f52c8a6665a05cf",
+  "source_commit": "befa04c020bde72e55daf275eb26dd12b8790252",
+  "notes": "DATA step deriving a combined state/division label and a rounded percent-change variable from SASHELP.US_DATA, then PROC SORT descending and PROC PRINT of the top 15. Jenner does not ship SASHELP.US_DATA so a small inline mock with matching columns stands in for it."
+}

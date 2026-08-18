@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_lab19_retain_bygroup",
+  "source_file": "lab19_730391571.sas",
+  "source_blob_sha": "fe33f78a25ed925b09d435278b2077638a5b381f",
+  "source_commit": "befa04c020bde72e55daf275eb26dd12b8790252",
+  "notes": "PROC SORT + a RETAIN/first.-last. BY-group accumulator DATA step summing nRuns/nRBI per league/division on SASHELP.BASEBALL, then PROC PRINT and PROC MEANS. SASHELP.BASEBALL is available on Jenner and used directly, unmodified from the original."
+}

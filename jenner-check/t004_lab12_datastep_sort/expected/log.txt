@@ -1,0 +1,50 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA sashelp_us_data_mock
+
+NOTE: Processing inline DATALINES (8 lines)
+NOTE: Invalid data for density_2010 in line 2 12-16.
+RULE:     ----+----1----+----2----+----3----+----4
+2         Texas West South Central 98.1 79.6
+NOTE: Invalid data for density_2000 in line 2 18-24.
+RULE:     ----+----1----+----2----+----3----+----4
+2         Texas West South Central 98.1 79.6
+NOTE: Invalid data for density_2010 in line 3 10-15.
+RULE:     ----+----1----+----2----+----3----+----4
+3         New York Middle Atlantic 411.2 401.9
+NOTE: Invalid data for density_2000 in line 3 17-24.
+RULE:     ----+----1----+----2----+----3----+----4
+3         New York Middle Atlantic 411.2 401.9
+NOTE: Invalid data for density_2010 in line 4 15-22.
+RULE:     ----+----1----+----2----+----3----+----4
+4         Florida South Atlantic 350.6 296.4
+NOTE: Invalid data for density_2010 in line 5 11-15.
+RULE:     ----+----1----+----2----+----3----+----4
+5         Ohio East North Central 282.3 277.3
+NOTE: Invalid data for density_2000 in line 5 17-23.
+RULE:     ----+----1----+----2----+----3----+----4
+5         Ohio East North Central 282.3 277.3
+NOTE: Invalid data for density_2010 in line 6 13-19.
+RULE:     ----+----1----+----2----+----3
+6         Vermont New England 67.9 65.8
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote sashelp_us_data_mock (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_us_data
+
+
+NOTE: Read 8 rows from sashelp_us_data_mock.
+NOTE: Wrote temp_us_data (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=temp_us_data
+
+NOTE: Read 8 rows from temp_us_data.
+NOTE: Wrote sorted_temp_us_data (8 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=sorted_temp_us_data
+
+NOTE: PROC PRINT completed: 8 observations printed, 6 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_lab18_array",
+  "source_file": "lab18_730391571.sas",
+  "source_blob_sha": "b89a827ce3cf1c7b99bbbdb64e2d04b6cecd695f",
+  "source_commit": "befa04c020bde72e55daf275eb26dd12b8790252",
+  "notes": "DATA step using _CHARACTER_/_NUMERIC_ arrays to uppercase all character variables and scale all numeric variables on SASHELP.HEART, then filters and PROC PRINTs. SASHELP.HEART is available on Jenner and used directly; the weight threshold was loosened from <160 to <180 versus the original because the real Jenner-hosted SASHELP.HEART data (post 1.1x scaling) does not have any rows under 160 among Female/Dead records -- this is the same array/upcase/scaling technique, adjusted only to make the filter produce visible output against Jenner's actual sashelp.heart contents."
+}

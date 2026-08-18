@@ -1,0 +1,10 @@
+                 First 10 Observations of Cause of Death and Age at Death from Temporary Heart Dataset
+
+  Obs                 DeathCause  AgeAtDeath
+    1  CANCER                           74.8
+    2  CANCER                           75.9
+    3  OTHER                            73.7
+    4  CEREBRAL VASCULAR DISEASE        79.2
+    5  OTHER                            83.6
+    6  CANCER                             77
+

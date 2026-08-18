@@ -1,0 +1,40 @@
+                                              Print Data from #1: Baseball
+
+  Obs  League (AL/NL)  Division (E/W)  Total Runs  Total RBIs
+    1  AL              E                     1750        1650
+    2  AL              W                      993        1008
+    3  NL              E                     1400        1313
+    4  NL              W                     1081        1020
+
+                       Proc Means on Baseball Data: Sum nRuns and nRBIs with League and Division
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : total_nruns Total Runs
+
+                                                                     N
+                               League (AL/NL)    Division (E/W)    Obs               Sum
+                               ---------------------------------------------------------
+                               AL                E                   1      1750.0000000
+
+                                                 W                   1       993.0000000
+
+                               NL                E                   1      1400.0000000
+
+                                                 W                   1      1081.0000000
+                               ---------------------------------------------------------
+
+                                      Analysis Variable : total_nrbi Total RBIs
+
+                                                                     N
+                               League (AL/NL)    Division (E/W)    Obs               Sum
+                               ---------------------------------------------------------
+                               AL                E                   1      1650.0000000
+
+                                                 W                   1      1008.0000000
+
+                               NL                E                   1      1313.0000000
+
+                                                 W                   1      1020.0000000
+                               ---------------------------------------------------------
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_lab02_contents_print",
+  "source_file": "lab02_730391571.sas",
+  "source_blob_sha": "9b8bd85c65bceee8f66475b4b07573d407e772e0",
+  "source_commit": "befa04c020bde72e55daf275eb26dd12b8790252",
+  "notes": "PROC CONTENTS + PROC PRINT + a personal-info DATA step on SASHELP.ORSALES; Jenner does not ship SASHELP.ORSALES so a small inline mock with the same columns (Product_Category, Product_Group, Product_Line, Profit, Quantity, Quarter, Total_Retail_Price, Year) stands in for it."
+}

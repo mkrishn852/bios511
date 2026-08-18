@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_lab24_macro",
+  "source_file": "lab24_730391571.sas",
+  "source_blob_sha": "62d5be02f303e49c2e69d3601a4cddd87a62af1d",
+  "source_commit": "befa04c020bde72e55daf275eb26dd12b8790252",
+  "notes": "Two parameterized macros (%program2 with PROC MEANS/PRINT, %program4 with a conditional %if gate) called against SASHELP-style data. Jenner does not ship SASHELP.PRICEDATA or SASHELP.SNACKS so small inline mocks with matching columns stand in for them; SASHELP.BASEBALL is used directly since Jenner has it."
+}
